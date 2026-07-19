@@ -1,0 +1,2 @@
+# ZAYZEN.PREM
+Akses.premium
